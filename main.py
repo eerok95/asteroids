@@ -41,6 +41,10 @@ def main():
             if player.check_collision(ast):
                 print("Game Over!")
                 sys.exit()
+            for shot in shots:
+                if shot.check_collision(ast):
+                    ast.split()
+                    shot.kill()
         pygame.display.flip()
         dt = clock.tick(60) / 1000  # Convert milliseconds to seconds
 
